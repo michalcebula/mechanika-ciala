@@ -44,7 +44,7 @@ export const defaults = {
     }
   ],
   credentials: [] as { title: string; institution: string; year?: string }[],
-  // Updated from the current Booksy review count on 2026-09-28; update manually or through Sanity.
-  reviews: [] as { name: string; text: string }[], rating: '5.0', reviewCount: '86',
+  // Review count supplied by the site owner on 2026-12-06; update manually or through Sanity.
+  reviews: [] as { name: string; text: string }[], rating: '5.0', reviewCount: '99',
   privacyApproved: false, privacyText: [] as string[]
 };
