@@ -128,3 +128,6 @@
 h1, h2 { white-space: pre-line; }
 
 .brand { text-transform: uppercase; }
+
+.cooperation + .reviews{padding-top:100px}
+@media(max-width:760px){.cooperation + .reviews{padding-top:65px}}
