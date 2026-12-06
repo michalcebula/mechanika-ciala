@@ -27,10 +27,10 @@ const reviewsLinkLabel = c.copy.home.reviewsLink.replace(/\s*↗\s*$/, '');
     </div>
     <div class="service-grid">{c.services.map((s,i)=><a class="service" href={withBase('/kontakt/')} aria-label={`${s.title} — przejdź do kontaktu`}><span class="number">0{i+1}</span><h3>{s.title}</h3><p>{s.description}</p></a>)}</div>
   </section>
-  <section class="section shell about-teaser"><img src={c.heroImage} alt={c.copy.images.index0} width="600" height="680" loading="lazy" /><div><p class="eyebrow">{c.copy.home.aboutLabel.replace(/^\d+\s*\/\s*/, '02 / ')}</p><h2>{c.copy.home.aboutTitle}</h2><p class="lead">{c.biography[0]}</p><a class="text-link" href={withBase('/o-mnie/')}>{c.copy.home.aboutLink} <ArrowUpRight /></a></div></section>
+  <section class="section about-band"><div class="shell about-teaser"><img src={c.heroImage} alt={c.copy.images.index0} width="600" height="680" loading="lazy" /><div><p class="eyebrow light">{c.copy.home.aboutLabel.replace(/^\d+\s*\/\s*/, '02 / ')}</p><h2>{c.copy.home.aboutTitle}</h2><p class="lead">{c.biography[0]}</p><a class="text-link" href={withBase('/o-mnie/')}>{c.copy.home.aboutLink} <ArrowUpRight /></a></div></div></section>
   <section class="approach cooperation" aria-labelledby="cooperation-title">
     <div class="shell approach-grid">
-      <div><p class="eyebrow light">{c.copy.home.cooperationLabel.replace(/^\d+\s*\/\s*/, '03 / ')}</p><h2 id="cooperation-title">{c.copy.home.cooperationTitle}</h2><a class="text-link" href={withBase('/kontakt/')}>{c.copy.home.cooperationLink} <ArrowUpRight /></a></div>
+      <div><p class="eyebrow">{c.copy.home.cooperationLabel.replace(/^\d+\s*\/\s*/, '03 / ')}</p><h2 id="cooperation-title">{c.copy.home.cooperationTitle}</h2><a class="text-link" href={withBase('/kontakt/')}>{c.copy.home.cooperationLink} <ArrowUpRight /></a></div>
       <div class="cooperation-copy">{c.copy.home.cooperationParagraphs.map(p=><p>{p}</p>)}</div>
     </div>
     {c.trainers.length > 0 && <div class="shell trainer-grid">{c.trainers.map(trainer =>
